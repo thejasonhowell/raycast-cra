@@ -1,5 +1,7 @@
 # Cra for Raycast
 
+**[Cra Power Tools](power-tools/README.md)** is a separate companion extension with seven commands for duplicates, bulk organization, folders, statistics, archive search, page text search and media controls. The root project remains the original Arc port.
+
 Local macOS port of the [Arc extension](https://github.com/raycast/extensions/tree/main/extensions/arc) by Thomas and contributors, under the included MIT license. The icon comes from the installed Cra app and is for local use. This is an unofficial port.
 
 ## Start here

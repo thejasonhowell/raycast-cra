@@ -1,0 +1,84 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "cra-power-tools",
+  "title": "Cra Power Tools",
+  "author": "thejasonhowell",
+  "description": "Review duplicate tabs, organize Spaces and folders, search archived tabs and page text, and pause media in Cra.",
+  "license": "MIT",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Productivity",
+    "Web"
+  ],
+  "icon": "icon.png",
+  "commands": [
+    {
+      "name": "organize",
+      "title": "Organize Tabs",
+      "subtitle": "Cra Power Tools",
+      "description": "Move, pin, group, copy or close selected tabs",
+      "mode": "view"
+    },
+    {
+      "name": "duplicates",
+      "title": "Review Duplicate Tabs",
+      "subtitle": "Cra Power Tools",
+      "description": "Compare exact URL matches within each Space",
+      "mode": "view"
+    },
+    {
+      "name": "folders",
+      "title": "Browse Folders",
+      "subtitle": "Cra Power Tools",
+      "description": "Browse pinned folders and create folders",
+      "mode": "view"
+    },
+    {
+      "name": "stats",
+      "title": "Session Statistics",
+      "subtitle": "Cra Power Tools",
+      "description": "See tab counts by Space, section and site",
+      "mode": "view"
+    },
+    {
+      "name": "archive",
+      "title": "Search Archived Tabs",
+      "subtitle": "Cra Power Tools",
+      "description": "Find and reopen links from Cra’s archive",
+      "mode": "view"
+    },
+    {
+      "name": "content",
+      "title": "Search Page Content",
+      "subtitle": "Cra Power Tools",
+      "description": "Find text in selected open pages",
+      "mode": "view"
+    },
+    {
+      "name": "pause",
+      "title": "Pause All Media",
+      "subtitle": "Cra Power Tools",
+      "description": "Pause playback across Cra windows and profiles",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.18.0",
+    "@raycast/utils": "^2.3.3"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist -o dist",
+    "dev": "ray develop",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.mjs"
+  }
+}
